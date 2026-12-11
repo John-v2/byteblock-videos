@@ -204,3 +204,6 @@ VIDEOS.append(dict(slug='slowphone', file='Why phones get slow',
         sc('office', pil(540, 640, 880, 110, 'DELETE UNUSED APPS', GRN, 'on:deleting', fs=40), pil(540, 780, 880, 110, 'RESTART OFTEN', BLU, 'on:restarting', fs=40),
            pil(540, 920, 880, 110, 'KEEP STORAGE FREE', ORG, 'on:keeping', fs=40), ch(PLAYER, 540, 1450, 1.0, 'smile', cheer('on:keeping'))),
     ]))
+
+from vids2 import V2
+VIDEOS += V2

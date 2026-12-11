@@ -179,7 +179,7 @@ def ic_chip(d, x, y, s, col, t, e):
     for i in range(4):
         d.rectangle((x - 96*s, y - 52*s + i * 34*s, x - 66*s, y - 40*s + i * 34*s), fill=(200, 200, 215)); d.rectangle((x + 66*s, y - 52*s + i * 34*s, x + 96*s, y - 40*s + i * 34*s), fill=(200, 200, 215))
     box(d, x - 70*s, y - 70*s, 140*s, 140*s, 30*s, col, r=int(14*s))
-    d.text((x, y), 'CPU', font=F(44 * s), fill=(255, 255, 255), anchor='mm')
+    d.text((x, y), e.get('label', 'CPU'), font=F(44 * s), fill=(255, 255, 255), anchor='mm')
 def ic_laptop(d, x, y, s, col, t, e):
     d.rounded_rectangle((x - 120*s, y - 100*s, x + 120*s, y + 50*s), int(14*s), fill=(40, 44, 70))
     d.rectangle((x - 104*s, y - 84*s, x + 104*s, y + 36*s), fill=(14, 24, 30))
