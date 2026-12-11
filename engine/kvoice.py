@@ -1,7 +1,7 @@
 import re, numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
 _k = Kokoro('kok/model.onnx', 'kok/voices.bin')
-VOICE, SPEED = 'am_michael', 1.05
+VOICE, SPEED = 'am_michael', 1.4
 def synth(text, path):
     parts = re.findall(r"[^,.?!]+[,.?!]?", text)
     audio, evmap, t, pos = [], {}, 0.0, 0
@@ -17,7 +17,7 @@ def synth(text, path):
         for (cp, w), wt in zip(words, wts):
             evmap[cp + 1] = t + dur * acc / tot; acc += wt
         audio.append(s); t += dur
-        pause = 0.28 if seg[-1] in '.?!' else 0.12 if seg[-1] == ',' else 0.05
+        pause = 0.14 if seg[-1] in '.?!' else 0.06 if seg[-1] == ',' else 0.02
         audio.append(np.zeros(int(pause * sr), np.float32)); t += pause
         pos = start + len(seg)
     a = np.concatenate(audio).astype(np.float32)

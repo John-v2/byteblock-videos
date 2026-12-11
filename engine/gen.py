@@ -329,7 +329,7 @@ def build_plan(v):
     for k, text in enumerate(v['speech']):
         dsp, evmap = kvoice.synth(text, f"out/{v['slug']}/voice_{k}.wav")
         toks = tokens_for(text, evmap, dsp)
-        dur = 0.25 + dsp + 0.45 + (1.9 if k == len(v['speech']) - 1 else 0)
+        dur = 0.25 + dsp + 0.2 + (1.9 if k == len(v['speech']) - 1 else 0)
         plan.append({'text': text, 'speech': dsp, 'tokens': toks, 'dur': dur, 'start': start}); start += dur
     json.dump(plan, open(f"out/{v['slug']}/plan.json", 'w'), indent=1)
     return plan

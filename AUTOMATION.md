@@ -37,7 +37,7 @@ Channel: ByteBlock — YouTube account via Windsor.ai for Social Media connector
 
 - Vertical 1080x1920, blocky 2.5D characters, word-by-word captions (drawn automatically at y≈1590 — keep
   elements above y≈1300 except characters standing at gy 1400–1450).
-- 5 scenes. Narration: one string per scene, ~12–20 words each, total ~30–38 s. Simple words, a hook in scene 1,
+- 5 scenes. Narration: one string per scene, ~12–20 words each, total ~22–28 s (voice runs at ~185 words per minute). Simple words, a hook in scene 1,
   a practical takeaway in scene 5. Spell acronyms with spaces so the voice reads letters ("A P I", "V P N").
 - Elements: `ch()` characters (PLAYER = main guy, WAITER, HACKER, WORK, BLUE, PINK, DNSC), `bub()` speech bubble,
   `blk()` labelled 3D block (can move with `to=`), `pil()` label pill, `ico()` icons
