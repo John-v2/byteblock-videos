@@ -1,0 +1,4 @@
+engine/out/
+engine/kok/
+__pycache__/
+*.pyc
